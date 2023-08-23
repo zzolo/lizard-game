@@ -1,0 +1,8 @@
+:root {
+  --color-text: #222222;
+}
+
+html,
+body {
+  width: 100vw;
+}
